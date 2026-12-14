@@ -1,0 +1,561 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --green: #495e57;
+  --ink: #233d34;
+  --yellow: #f4ce14;
+  --paper: #fffdf7;
+  --pale: #eff3ed;
+  font:
+    17px/1.5 Karla,
+    Arial,
+    sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+}
+.wrap {
+  width: min(1120px, 88%);
+  margin: auto;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid #2478bf;
+  outline-offset: 4px;
+}
+main:focus,
+form:focus {
+  outline: 0;
+}
+.skip {
+  position: absolute;
+  top: -90px;
+  background: white;
+  padding: 10px;
+  z-index: 5;
+}
+.skip:focus {
+  top: 0;
+}
+.bar,
+.line,
+nav,
+.brand,
+.btn {
+  display: flex;
+  align-items: center;
+}
+.bar,
+.line {
+  justify-content: space-between;
+  gap: 12px;
+}
+header {
+  position: relative;
+  z-index: 3;
+  border-bottom: 1px solid #233d3410;
+}
+.bar {
+  height: 88px;
+}
+.brand {
+  font:
+    500 36px/1 "Markazi Text",
+    Georgia,
+    serif;
+  letter-spacing: -1px;
+  white-space: nowrap;
+  gap: 6px;
+}
+.brand img {
+  width: 42px;
+}
+nav {
+  gap: clamp(20px, 3vw, 46px);
+  font-weight: bold;
+  font-size: 16px;
+}
+nav a {
+  padding: 8px 0;
+  border-bottom: 3px solid transparent;
+}
+nav a:hover,
+nav .active {
+  border-color: var(--yellow);
+}
+.toggle {
+  display: none;
+}
+.btn {
+  background: var(--yellow);
+  color: #192d24;
+  display: inline-flex;
+  border-radius: 12px;
+  padding: 14px 24px;
+  gap: 14px;
+  font-weight: bold;
+  justify-content: center;
+  transition: background 0.16s;
+}
+.btn:hover {
+  background: #ffdf4d;
+}
+.btn.dark {
+  color: white;
+  background: var(--green);
+  padding: 12px 20px;
+  gap: 10px;
+  font-size: 16px;
+}
+.dark:hover {
+  background: var(--ink);
+}
+h1,
+h2,
+h3 {
+  font:
+    500 60px/0.98 "Markazi Text",
+    Georgia,
+    serif;
+  margin: 0;
+  letter-spacing: -0.025em;
+}
+h2 {
+  font-size: 54px;
+}
+h3 {
+  font-size: 31px;
+  line-height: 1.05;
+}
+.hero {
+  background: var(--green);
+  color: #fffdf7;
+}
+.split {
+  display: grid;
+  grid-template-columns: 0.94fr 1.06fr;
+  align-items: center;
+  gap: 6%;
+  padding: 54px 0;
+}
+.eyebrow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.eyebrow:before {
+  content: "";
+  width: 34px;
+  height: 2px;
+  background: var(--yellow);
+}
+.hero h1 {
+  font-size: clamp(70px, 8.2vw, 112px);
+  color: var(--yellow);
+  margin: 18px 0 0;
+  line-height: 0.83;
+  letter-spacing: -0.035em;
+}
+.hero em {
+  font:
+    italic 500 50px/1 "Markazi Text",
+    Georgia,
+    serif;
+}
+.hero p {
+  max-width: 405px;
+  font-size: 20px;
+  margin: 20px 0 28px;
+}
+.btn span {
+  font-size: 24px;
+  line-height: 1;
+}
+figure {
+  position: relative;
+  margin: 0;
+}
+.split img {
+  display: block;
+  width: 100%;
+  height: clamp(342px, 29vw, 410px);
+  object-fit: cover;
+  border-radius: 23px;
+}
+figure svg {
+  position: absolute;
+  top: -36px;
+  right: -40px;
+  width: 77px;
+}
+.section {
+  padding: 60px 0 78px;
+}
+.more {
+  font-weight: 700;
+  border-bottom: 2px solid var(--yellow);
+  white-space: nowrap;
+}
+.more span {
+  margin-left: 6px;
+}
+.more:hover,
+footer a:hover {
+  color: #866013;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px 26px;
+  margin-top: 28px;
+}
+article img {
+  width: 100%;
+  aspect-ratio: 1.55;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  margin-bottom: 20px;
+}
+article b {
+  color: #964627;
+}
+article p {
+  margin: 0.4rem 0;
+  color: #52645c;
+}
+.story {
+  background: var(--pale);
+}
+.story h2 {
+  margin-top: 18px;
+}
+.story img {
+  height: 320px;
+}
+footer {
+  padding: 32px 0;
+  border-top: 1px solid #dae0d9;
+  font-size: 15px;
+}
+.filters,
+.times {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+.filters button,
+.times span,
+td button {
+  padding: 9px 16px;
+  border: 1px solid #72847d;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.filters [aria-pressed="true"],
+.times input:checked + span,
+td button:hover {
+  background: var(--green);
+  color: white;
+}
+.section > .btn {
+  margin-top: 32px;
+}
+.booking {
+  display: grid;
+  grid-template-columns: 36% 1fr;
+  gap: 8%;
+  padding: 56px 0 72px;
+  max-width: 990px;
+  align-items: start;
+}
+aside {
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--green);
+  color: white;
+}
+aside div {
+  padding: 28px;
+}
+aside img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+aside h2 {
+  color: var(--yellow);
+}
+.booking h1 {
+  margin: 14px 0 24px;
+}
+form label,
+legend {
+  display: block;
+  font-weight: bold;
+  margin: 14px 0 6px;
+  padding: 0;
+}
+input:not([type="radio"]),
+textarea,
+select {
+  display: block;
+  border: 1px solid #72847d;
+  border-radius: 9px;
+  background: white;
+  padding: 11px;
+  width: 100%;
+  min-width: 0;
+  min-height: 49px;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+  margin: 20px 0;
+}
+.times {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 4px 0 10px;
+}
+.times label {
+  margin: 0;
+  position: relative;
+}
+.times input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.times span {
+  text-align: center;
+  display: block;
+  padding: 9px 2px;
+}
+.times input:focus-visible + span {
+  outline: 3px solid #2478bf;
+  outline-offset: 2px;
+}
+.times label:hover span,
+.filters button:hover {
+  box-shadow: 0 0 0 2px var(--green);
+}
+textarea {
+  margin-bottom: 20px;
+}
+[aria-invalid="true"] {
+  border-color: #ae3527 !important;
+}
+.error,
+[role="alert"] {
+  color: #a32d22;
+  display: block;
+  margin-top: 5px;
+}
+.summary {
+  background: var(--pale);
+  padding: 14px;
+  border-radius: 10px;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+caption {
+  text-align: left;
+  padding: 12px 0;
+}
+th,
+td {
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+th {
+  background: var(--pale);
+}
+@media (max-width: 900px) {
+  nav {
+    display: none;
+  }
+  nav.open {
+    display: grid;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--paper);
+    padding: 10px 6% 26px;
+    gap: 6px;
+    box-shadow: 0 12px 12px #0001;
+  }
+  .toggle {
+    display: block;
+    font-size: 26px;
+    width: 40px;
+  }
+  .dark {
+    margin-left: auto;
+  }
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .booking {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+    gap: 0;
+  }
+  aside {
+    display: none;
+  }
+  figure svg {
+    right: -26px;
+  }
+}
+@media (max-width: 720px) {
+  .bar {
+    height: 72px;
+    gap: 5px;
+  }
+  .brand {
+    font-size: 27px;
+    gap: 2px;
+  }
+  .brand img {
+    width: 32px;
+  }
+  .btn.dark {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .dark svg {
+    display: none;
+  }
+  .wrap {
+    width: 90%;
+  }
+  .split,
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .split {
+    padding: 36px 0;
+  }
+  .hero h1 {
+    font-size: clamp(60px, 16vw, 88px);
+  }
+  .hero em {
+    font-size: 39px;
+  }
+  .hero p {
+    font-size: 18px;
+    margin: 13px 0 20px;
+  }
+  .split img {
+    height: clamp(210px, 58vw, 320px);
+  }
+  figure svg {
+    width: 49px;
+    top: -23px;
+    right: -12px;
+  }
+  h1 {
+    font-size: 46px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  .line {
+    flex-wrap: wrap;
+  }
+  .section,
+  .booking {
+    padding: 36px 0;
+  }
+  .filters {
+    gap: 6px;
+  }
+  .filters button {
+    padding: 8px 11px;
+    font-size: 15px;
+  }
+  footer .line {
+    flex-direction: column;
+  }
+  .times {
+    font-size: 15px;
+  }
+}
+@media (max-width: 375px) {
+  .bar .brand img {
+    display: none;
+  }
+  .btn.dark {
+    padding: 9px 6px;
+  }
+  .pair {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .btn {
+    padding: 12px;
+  }
+}
+.compactNote {
+  display: none;
+}
+@media (max-width: 900px) {
+  .compactNote {
+    display: block;
+    margin-bottom: 12px;
+  }
+}
+.btn span,
+.more span {
+  font-family: Arial, sans-serif;
+}
